@@ -117,6 +117,84 @@ a {
   color: var(--red);
 }
 
+/* SHOPPING CART PANEL */
+
+.cart-panel {
+  position: fixed;
+  top: 0;
+  left: -450px;
+  width: min(400px, 90%);
+  height: 100vh;
+  background: white;
+  z-index: 999;
+  padding: 25px;
+  box-shadow: 0 0 40px #0002;
+  transition: .35s;
+  overflow-y: auto;
+}
+
+.cart-panel.active {
+  left: 0;
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.cart-header button,
+.cart-controls button {
+  border: none;
+  padding: 9px 13px;
+  border-radius: 8px;
+  background: #e52335;
+  color: white;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.cart-item {
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-item p {
+  color: #e52335;
+  margin-top: 7px;
+}
+
+.cart-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.cart-controls button:last-child {
+  background: #222;
+}
+
+.cart-footer {
+  margin-top: 25px;
+}
+
+.cart-total {
+  color: #e52335;
+  margin-bottom: 15px;
+}
+
+.clear-cart {
+  background: #111;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
 /* HERO */
 
 .hero {
