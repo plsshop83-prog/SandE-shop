@@ -424,3 +424,74 @@ footer small {
     grid-template-columns: 1fr;
   }
 }
+/* کارت‌های محصولات */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.product-card {
+  position: relative;
+  background: #fff;
+  color: #222;
+  padding: 22px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.product-image {
+  font-size: 55px;
+  padding: 20px;
+}
+
+.product-card h3 {
+  margin: 15px 0 8px;
+}
+
+.product-card p {
+  color: #777;
+}
+
+.product-card strong {
+  display: block;
+  color: #d71920;
+  font-size: 19px;
+  margin: 12px 0;
+}
+
+.product-card del {
+  color: #999;
+}
+
+.discount-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #d71920;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.product-card button {
+  width: 100%;
+  border: none;
+  background: #171717;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.product-card button:hover {
+  background: #d71920;
+  }
