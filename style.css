@@ -495,3 +495,46 @@ footer small {
 .product-card button:hover {
   background: #d71920;
   }
+/* پنجره سبد خرید */
+.cart-panel {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 420px;
+  max-height: 80vh;
+  overflow-y: auto;
+  background: white;
+  color: #222;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+  z-index: 9999;
+}
+
+.cart-panel h2 {
+  color: #d71920;
+  margin-top: 0;
+}
+
+.cart-items p {
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-total {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.close-cart {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #d71920;
+  color: white;
+  cursor: pointer;
+}
