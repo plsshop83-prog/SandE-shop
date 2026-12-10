@@ -40,3 +40,47 @@ products.forEach((product) => {
 });
 
 updateCart();
+// نمایش سبد خرید
+const cartPanel = document.createElement("div");
+cartPanel.className = "cart-panel";
+
+cartPanel.innerHTML = `
+  <h2>سبد خرید شما</h2>
+  <div class="cart-items"></div>
+  <p class="cart-total">مجموع: ۰ تومان</p>
+  <button class="close-cart">بستن</button>
+`;
+
+document.body.appendChild(cartPanel);
+
+function showCart() {
+  const itemsContainer = cartPanel.querySelector(".cart-items");
+
+  itemsContainer.innerHTML = "";
+
+  cart.forEach((item) => {
+    const row = document.createElement("p");
+    row.textContent =
+      item.name + " × " + item.quantity +
+      " — " + (item.price * item.quantity).toLocaleString("fa-IR") +
+      " تومان";
+
+    itemsContainer.appendChild(row);
+  });
+
+  const total = cart.reduce(
+    (sum, item) => sum + item.price * item.quantity,
+    0
+  );
+
+  cartPanel.querySelector(".cart-total").textContent =
+    "مجموع: " + total.toLocaleString("fa-IR") + " تومان";
+
+  cartPanel.style.display = "block";
+}
+
+cartButton.addEventListener("click", showCart);
+
+cartPanel.querySelector(".close-cart").addEventListener("click", () => {
+  cartPanel.style.display = "none";
+});
